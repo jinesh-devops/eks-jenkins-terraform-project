@@ -39,7 +39,7 @@ variable "node_instance_type" {
 }
 
 variable "node_desired" {
-  default = 2
+  default = 1
 }
 
 variable "node_min" {
