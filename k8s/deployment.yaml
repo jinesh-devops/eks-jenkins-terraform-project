@@ -16,5 +16,8 @@ spec:
       - name: hello
         image: IMAGE_PLACEHOLDER
         ports:
-        - containerPort: 80
+        - containerPort: 8080
+        securityContext:
+          runAsNonRoot: true
+          allowPrivilegeEscalation: false
 
